@@ -65,7 +65,7 @@ export interface FadeViewViewModel<V> {
   transitionDurationMs?: number;
   transitionBlurStyle?: BlurStyle;
   /**
-   * We have the ability to include a custom placeholder before loading has occured
+   * We have the ability to include a custom placeholder before loading has occurred
    */
   placeholderEnabled?: boolean;
   /**
