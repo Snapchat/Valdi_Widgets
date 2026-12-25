@@ -57,7 +57,7 @@ export type TextFieldWrapperViewModel = Pick<TextField, TextFieldPassthroughAttr
  * behaviour will be different on android if the
  * Activity:windowSoftInputMode value is set to anything other than "Nothing"
  * This is because android will already handle the keyboard's apparition logic in this case
- * and we will no-op here to avoid conflicting bevahiour
+ * and we will no-op here to avoid conflicting behaviour
  */
 export class TextFieldWrapper extends TextInputWrapper<TextFieldWrapperViewModel> {
   onRender(): void {

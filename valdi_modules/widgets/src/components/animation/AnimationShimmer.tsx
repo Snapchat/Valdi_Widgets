@@ -80,7 +80,7 @@ export class AnimationShimmer extends Component<AnimationShimmerViewModel> {
   private scheduleAnimationStage(stage: AnimationShimmerStage): void {
     // Run the animation block
     void this.runAnimationStage(stage).then(() => {
-      // After the animatin is finished, check if we are done
+      // After the animation is finished, check if we are done
       if (this.animationDestroyed) {
         return;
       }

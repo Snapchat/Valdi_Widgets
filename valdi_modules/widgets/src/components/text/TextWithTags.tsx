@@ -98,7 +98,7 @@ export class TextWithTags extends Component<TextWithTagsViewModel> {
   /**
    * If the rendering is complicated, we use a multi-label approach.
    * The trade off is:
-   * - Multi labels support 100% of the feature-set (mutliple font/accessibilityId etc)
+   * - Multi labels support 100% of the feature-set (multiple font/accessibilityId etc)
    * - Line breaks are quite terrible as flexbox is not a text layout engine
    */
   private onRenderTextUsingMultipleLabels(): void {
